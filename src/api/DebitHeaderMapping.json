@@ -1,0 +1,80 @@
+[
+  { "headerName": "बाऊचर संख्या", "field": "voucherNumber" },
+  { "headerName": "खाते का पृष्ठ", "field": "accountPage" },
+  { "headerName": "किसे दिया", "field": "givenTo" },
+  { "headerName": "ग्राम", "field": "village" },
+  { "headerName": "चैक नम्बर", "field": "chequeNumber" },
+  { "headerName": "कुल रूपया जो दिया गया", "field": "totalAmountGiven" },
+  { "headerName": "हिस्सा वापसी", "field": "shareReturn" },
+  {
+    "headerName": "ऋण जो दिया गया कृषक सदस्यों को",
+    "field": "loanGivenToFarmerMembers"
+  },
+  { "headerName": "मध्यकालीन ऋण", "field": "mediumTermLoan" },
+  {
+    "headerName": "सदस्यों को उपभोग अल्पकालीन ऋण",
+    "field": "shortTermConsumptionLoanToMembers"
+  },
+  { "headerName": "अमानत वापसी", "field": "depositReturn" },
+  {
+    "headerName": "ऋण जो सहकारी बैंक को अदा किया",
+    "field": "loanRepaidToCooperativeBank"
+  },
+  { "headerName": "सूद जो दिया गया", "field": "interestPaid" },
+  {
+    "headerName": "रूपया बाहर लगाया या अदा किया गया",
+    "field": "amountInvestedOrRepaid"
+  },
+  { "headerName": "माल जो खरीद किया", "field": "goodsPurchased" },
+  { "headerName": "सायर खर्च", "field": "miscellaneousExpenses" },
+  {
+    "headerName": "अन्य धन जो सदस्यों को दिया गया",
+    "field": "otherFundsGivenToMembers"
+  },
+  {
+    "headerName": "अन्य धन जो सैन्ट्रल बैंक से या बैंक द्वारा दिया गया",
+    "field": "otherFundsReceivedFromCentralBank"
+  },
+  { "headerName": "अन्य व्यय", "field": "otherExpenses" },
+  { "headerName": "शेष रोकड", "field": "closingCashBalance" },
+  {
+    "headerName": "विवरण लिखने वाले खजान्ची/इन्चार्ज के हस्ताक्षर",
+    "field": "cashierOrInchargeSignature"
+  },
+
+  { "headerName": "नगद", "field": "cash" },
+  { "headerName": "ट्रांसफर द्वारा", "field": "throughTransfer" },
+  { "headerName": "अल्पकालीन ऋण", "field": "shortTermLoan" },
+  { "headerName": "सदस्यों को", "field": "toMembers" },
+  { "headerName": "ग्रामीण बचत केन्द्र", "field": "ruralSavingsCenter" },
+  { "headerName": "समिति को", "field": "toCommittee" },
+  { "headerName": "अल्पकालीन ऋण", "field": "shortTermLoanToNonFarmers" },
+  { "headerName": "अकृषक उपभोग", "field": "consumptionForNonFarmers" },
+  { "headerName": "मध्यकालीन", "field": "mediumTerm" },
+  { "headerName": "कैश एण्ड कैरी", "field": "cashAndCarry" },
+  { "headerName": "ऋण पर", "field": "onLoan" },
+  { "headerName": "अमानतों पर", "field": "onDeposits" },
+  { "headerName": "को-आपरेटिव बैंक में", "field": "inCooperativeBank" },
+  { "headerName": "इफको/ कृभको", "field": "IFFCO/IFFCO KRIVCO" },
+  { "headerName": "समितियों से", "field": "From committees" },
+  { "headerName": "बिक्री की वस्तु ", "field": "Item of sale " },
+
+  { "headerName": "बडे कृषक", "field": "Big Farmers" },
+  { "headerName": "छोटे कृषक", "field": "Small Farmers" },
+  { "headerName": "सदस्यों को", "field": "Members" },
+  { "headerName": "गैर सदस्यों को", "field": "Non-members" },
+  { "headerName": "बडे कृषक", "field": "Big Farmers" },
+  { "headerName": "छोटे कृषक", "field": "Small Farmers" },
+  { "headerName": "प्रबन्धकीय खाता", "field": "Managerial Account" },
+  { "headerName": "सी0सी0एल0 ब्ण्ब्ण्स्ण्", "field": "CCL CCL" },
+  { "headerName": "कैश एण्ड कैरी", "field": "Cash & Carry" },
+  { "headerName": "अन्य", "field": "other" },
+  { "headerName": "खाद", "field": "manure" },
+  { "headerName": "स्टेशनरी", "field": "stationery" },
+  { "headerName": "डैड स्टॉक", "field": "Dad Stock" },
+
+  { "headerName": "नगद", "field": "cash" },
+  { "headerName": "खाद", "field": "manure" },
+  { "headerName": "नगद", "field": "cash" },
+  { "headerName": "खाद", "field": "manure" }
+]

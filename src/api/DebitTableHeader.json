@@ -1,0 +1,137 @@
+[
+  {
+    "header": "क्र० स०",
+    "field": "serialNumber"
+  },
+  {
+    "header": "बाऊचर संख्या",
+    "field": "voucherNumber"
+  },
+  {
+    "header": "खाते का पृष्ठ",
+    "field": "accountPage"
+  },
+  {
+    "header": "किसे दिया",
+    "field": "PaidTo"
+  },
+  {
+    "header": "ग्राम",
+    "field": "Village"
+  },
+  {
+    "header": "बैंक नम्बर",
+    "field": "checkNumber"
+  },
+  {
+    "header": "कुल रूपया जो दिया गया",
+    "field": "totalAmountPaid",
+    "children": [
+      {
+        "header": "नगद",
+        "field": "cash"
+      },
+      {
+        "header": "ट्रासफर द्वारा",
+        "field": "byTransfer"
+      }
+    ]
+  },
+  {
+    "header": "हिस्सा वापसी",
+    "field": "shareReturn"
+  },
+  {
+    "header": "ऋण जो दिया गया कृषक सदस्यों को",
+    "children": [
+      {
+        "header": "अल्पकालीन ऋण",
+        "children": [
+          {
+            "header": "बडे कृषक",
+            "children": [
+              {
+                "header": "नगद",
+                "field": "cash"
+              },
+              {
+                "header": "खाद",
+                "field": "fertilizer"
+              }
+            ]
+          },
+          {
+            "header": "छोटे कृषक",
+            "children": [
+              {
+                "header": "नगद",
+                "field": "cash"
+              },
+              {
+                "header": "खाद",
+                "field": "fertilizer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "header": "मध्यकालीन ऋण",
+    "field": "mediumTermLoan"
+  },
+  {
+    "header": "सदस्यों को ऋण उपभोग अल्पकालीन",
+    "field": "loanToConsumerMembersShortTerm"
+  },
+  {
+    "header": "अमानत वापसी",
+    "field": "depositReturn",
+    "children": [
+      {
+        "header": ""
+      }
+    ]
+  },
+  {
+    "header": "load paid to Co-operative bank",
+    "children": []
+  },
+  {
+    "header": "the interest which",
+    "children": []
+  },
+  {
+    "header": "money paid out",
+    "children": []
+  },
+  {
+    "header": "goods purchased",
+    "children": []
+  },
+  {
+    "header": "sire expenses",
+    "field": "sire expenses"
+  },
+  {
+    "header": "Other monies paid to members",
+    "field": "Other monies paid to members"
+  },
+  {
+    "header": "Other monies advanced to or from the Central Bank",
+    "field": "Other monies advanced to or from the Central Bank"
+  },
+  {
+    "header": "other expenses",
+    "field": "other expenses"
+  },
+  {
+    "header": "remaining cash",
+    "field": "remaining cash"
+  },
+  {
+    "header": "Signature of the Cashier/Incharge writing the statement",
+    "field": "Signature of the Cashier/Incharge writing the statement"
+  }
+]

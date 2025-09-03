@@ -1,0 +1,1187 @@
+[
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  },
+  {
+    "transactionDate": "2023-10-01",
+    "receiptNumber": "RN001",
+    "accountNumber": "AC12345",
+    "receivedFrom": "राम कुमार",
+    "village": "गांव A",
+    "totalAmountReceived": {
+      "cash": "5000",
+      "byTransfer": "2000",
+      "shareFromMembers": "1500",
+      "interestFromMembers": "300",
+      "interestFromOtherSources": "200"
+    },
+    "loanRepaymentFromMembers": {
+      "byTheCommittee": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "1000",
+          "shortTermSmallFarmers": "800"
+        },
+        "mediumTermLoan": "1200",
+        "fromConsumerMembers": "600",
+        "outstandingLoan": "400"
+      },
+      "byOtherSources": {
+        "shortTermLoan": {
+          "shortTermLargeFarmers": "500",
+          "shortTermSmallFarmers": "300"
+        },
+        "mediumTermLoan": "700",
+        "fromConsumerMembers": "200",
+        "outstandingLoan": "100"
+      }
+    },
+    "deposit": {
+      "depositFromMembers": {
+        "depositFromMembers": "2500",
+        "depositFromNonMembers": "1500"
+      },
+      "ruralSavingsCenter": "800",
+      "toTheCommittee": "600"
+    },
+    "loanFromCooperativeBank": {
+      "loanShortTerm": {
+        "loanShortTermLargeFarmers": "2000",
+        "loanShortTermSmallFarmers": "2000"
+      },
+      "loanMediumTerm": "3000",
+      "loanCashAndCarry": "1000"
+    },
+    "depositAndOtherFundsReturned": {
+      "toCooperativeBank": {
+        "managerialExpenses": "500",
+        "ccl": "500",
+        "fertilizerCcr": "500",
+        "returnedCashAndCarry": "500"
+      },
+      "iffcoKribhco": "400",
+      "fromCommittees": "400"
+    },
+    "amountFromSaleOfGoods": {
+      "saleOfGoods": {
+        "saleFertilizer": "4000",
+        "saleEmpty1": "1200",
+        "saleEmpty2": "800",
+        "saleEmpty3": "0",
+        "saleEmpty4": "0"
+      },
+      "saleDeadStock": "500"
+    },
+    "otherFromMembers": {
+      "otherAdmissionFee": "300",
+      "otherContribution": "200",
+      "otherBuilding": "100",
+      "otherPenalty": "50",
+      "otherMiscellaneous": "150"
+    },
+    "otherFromBank": "1000",
+    "otherIncome": "700"
+  }
+]

@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-navbar {
+  background-color: #cd7d22;
+}
+
+.multipurpose-row{
+  background-color: #dfe2f0;
+  justify-content: space-between;
+}
+
+.toggler-btn {
+  width: fit-content;
+  padding: 0.25rem;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
