@@ -4,11 +4,11 @@ use Inertia\Inertia;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return Inertia::render("Credit");
+    return Inertia::render("CreditPage");
 });
 
-Route::inertia('/credit', 'Credit');
+Route::inertia('/credit', 'CreditPage');
 
 Route::get('/debit', function () {
-    return Inertia::render('Debit');
+    return Inertia::render('DebitPage');
 });

@@ -1,12 +1,14 @@
 import AppLayout from "@/Layouts/AppLayout";
 
-const Debit = () => {
+const DebitPage = () => {
     return (
         <AppLayout>
             <table className="table table-bordered table-responsive table-hover text-nowrap mb-0">
                 <thead className="table-secondary text-center align-middle sticky-top ">
                     <tr>
-                        <th rowSpan={4} className="position-sticky z-1 start-0 text-wrap">
+                        <th
+                            rowSpan={4}
+                            className="position-sticky z-1 start-0 text-wrap">
                             क्र० सं०
                         </th>
                         <th rowSpan={4}>बाऊचर संख्या</th>
@@ -82,4 +84,4 @@ const Debit = () => {
     );
 };
 
-export default Debit;
+export default DebitPage;
