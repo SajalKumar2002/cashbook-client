@@ -1,0 +1,20 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-BvT7eZ8V.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/App.jsx": {
+    "file": "assets/App-BIzX-3Sq.js",
+    "name": "App",
+    "src": "resources/js/App.jsx",
+    "isEntry": true,
+    "css": [
+      "assets/App-C11chwFa.css",
+      "assets/app-BvT7eZ8V.css"
+    ]
+  }
+}
