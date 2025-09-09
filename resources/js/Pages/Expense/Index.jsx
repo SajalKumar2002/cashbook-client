@@ -2,6 +2,7 @@ import { useState } from "react";
 import AppLayout from "@/Layouts/AppLayout";
 import TableBody from "@/components/Expense/TableBody";
 import { Filter as FilterIcon, ChevronDown, ChevronUp, Plus, X } from "lucide-react";
+import { Head } from "@inertiajs/react";
 
 const ExpensePage = () => {
     const [newRow, setNewRow] = useState(false);
@@ -22,6 +23,7 @@ const ExpensePage = () => {
 
     return (
         <AppLayout>
+            <Head title="Expense Records" />
             <div className="container-fluid d-flex flex-column h-100">
                 {/* Fixed header section */}
                 <div className="position-sticky bg-white py-2" style={{ top: "64px", zIndex: 900 }}>

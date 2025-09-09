@@ -4,6 +4,7 @@ import GuestLayout from '@/Layouts/GuestLayout';
 export default function Login() {
     return (
         <GuestLayout>
+            <Head title="Login" />
             <div className="login-box">
                 <div className="login-header">
                     <h2>Secure Login</h2>
