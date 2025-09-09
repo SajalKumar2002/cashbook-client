@@ -4,28 +4,67 @@
     box-sizing: border-box;
 }
 
-.bg-navbar {
-    background-color: #cd7d22;
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
 }
 
-.multipurpose-row {
-    background-color: #e2e3e5;
-    justify-content: space-between;
+/* Show dropdown menu when active */
+.user-dropdown-menu.show {
+    display: block;
 }
 
-.toggler-btn {
-    width: fit-content;
-    background-color: white;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
-
+/* Table styles */
 table > tbody > tr > td {
     min-width: 5rem !important;
 }
 
-.add-row-btn {
-    right: 0;
-    padding-bottom: 1rem;
-    z-index: 1021;
-    top: 5rem;
+/* Table header styles */
+.table thead th {
+    vertical-align: middle;
+    text-align: center;
+    font-size: 0.85rem;
+    white-space: normal;
+    min-width: 5rem;
+}
+
+.table thead th.position-sticky {
+    z-index: 2;
+    background-color: #e2e3e5;
+    left: 0;
+}
+
+/* Utility classes */
+.text-center {
+    text-align: center;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.me-2 {
+    margin-right: 0.5rem;
+}
+
+.ms-1 {
+    margin-left: 0.25rem;
+}
+
+.me-3 {
+    margin-right: 1rem;
+}
+
+.container-fluid {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* Font size utility */
+.fs-7 {
+    font-size: 0.85rem !important;
 }

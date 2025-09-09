@@ -18,7 +18,9 @@
         "@inertiajs/react": "^2.1.5",
         "@popperjs/core": "^2.11.8",
         "bootstrap": "^5.3.8",
+        "lucide-react": "^0.543.0",
         "react": "^19.1.1",
-        "react-dom": "^19.1.1"
+        "react-dom": "^19.1.1",
+        "ziggy-js": "^2.5.3"
     }
 }
