@@ -39,15 +39,28 @@ return new class extends Migration
             $table->integer('last_activity')->index();
         });
 
-        DB::table('users')->insert([
-            'name' => 'Admin',
-            'email' => 'admin@society.com',
-            'email_verified_at' => now(),
-            'password' => Hash::make('password'),
-            'remember_token' => Str::random(10),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ]);
+        if(app()->environment('production')){
+            DB::table('users')->insert([
+                'name' => 'Admin',
+                'email' => 'admin@society.com',
+                'email_verified_at' => now(),
+                'password' => Hash::make('society123'),
+                'remember_token' => Str::random(10),
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+        }
+        else{
+            DB::table('users')->insert([
+                'name' => 'Admin',
+                'email' => 'test@user.com',
+                'email_verified_at' => now(),
+                'password' => Hash::make('password'),
+                'remember_token' => Str::random(10),
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+        }
     }
 
     /**

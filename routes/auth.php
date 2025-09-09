@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 Route::middleware(['guest'])->group(function () {
     Route::group(['prefix' => 'login'], function () {
         Route::get('/', [App\Http\Controllers\Auth\LoginController::class, 'index'])->name('login');
-        Route::post('/', [App\Http\Controllers\Auth\LoginController::class, 'store']);
+        Route::post('/', [App\Http\Controllers\Auth\LoginController::class, 'store'])->name('login.attempt');
     });
 });
 

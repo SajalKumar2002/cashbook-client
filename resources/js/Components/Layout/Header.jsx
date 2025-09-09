@@ -1,9 +1,13 @@
-import { Link, router } from "@inertiajs/react";
+import { router } from "@inertiajs/react";
+import { Menu, User, LogOut, ChevronDown } from "lucide-react";
 import { useState } from "react";
-import { Menu, User, ChevronDown, BarChart3, LogOut } from "lucide-react";
 
 const Header = ({ auth, toggleSidebar }) => {
     const [showDropdown, setShowDropdown] = useState(false);
+
+    const handleLogout = () => {
+        router.post('/logout');
+    };
 
     return (
         <header className="app-header">
@@ -25,23 +29,27 @@ const Header = ({ auth, toggleSidebar }) => {
 
                     <div className="header-right">
                         {auth && auth.user && (
-                            <div className="user-dropdown">
+                            <div className="dropdown">
                                 <button
-                                    className="user-dropdown-toggle"
+                                    className="dropdown-toggle"
+                                    type="button"
+                                    id="userDropdown"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false"
                                     onClick={() => setShowDropdown(!showDropdown)}
                                 >
                                     <User size={18} className="me-2" />
                                     <span>{auth.user.name}</span>
-                                    <ChevronDown size={16} className="ms-1" />
+                                    {/* <ChevronDown size={16} className="ms-2" /> */}
                                 </button>
-                                <div className={`user-dropdown-menu ${showDropdown ? 'show' : ''}`}>
-                                    <Link href="/dashboard" className="dropdown-item">
-                                        <BarChart3 size={16} className="me-2" /> Dashboard
-                                    </Link>
-                                    <button onClick={() => router.post('/logout')} className="dropdown-item">
-                                        <LogOut size={16} className="me-2" /> Logout
-                                    </button>
-                                </div>
+                                <ul className={`dropdown-menu ${showDropdown ? 'show' : ''}`} aria-labelledby="userDropdown">
+                                    <li>
+                                        <button className="dropdown-item" type="button" onClick={handleLogout}>
+                                            <LogOut size={16} className="me-2" />
+                                            <span>Logout</span>
+                                        </button>
+                                    </li>
+                                </ul>
                             </div>
                         )}
                     </div>

@@ -2,21 +2,21 @@ import React from 'react';
 
 const GuestLayout = ({ children }) => {
     return (
-        <div className="d-flex flex-column vh-100 align-items-center justify-content-center bg-light">
-            <div className="container">
-                <div className="row justify-content-center">
-                    <div className="col-md-6 col-lg-5">
-                        <div className="card shadow">
-                            <div className="card-header bg-navbar text-white text-center py-3">
-                                <h4 className="mb-0 fw-bold">बहुउद्देशीय साधन सहकारी समिति लि0</h4>
-                            </div>
-                            <div className="card-body p-4">
-                                {children}
-                            </div>
-                        </div>
-                    </div>
+        <div className="guest-layout">
+            <div className="welcome-banner">
+                <div className="society-branding">
+                    <h1 className="society-name">बहुउद्देशीय साधन सहकारी समिति लि0</h1>
+                    <div className="society-tagline">Society Cashbook Management System</div>
                 </div>
             </div>
+
+            <div className="auth-container">
+                {children}
+            </div>
+
+            <footer className="guest-footer">
+                <p>&copy; {new Date().getFullYear()} Society Cashbook</p>
+            </footer>
         </div>
     );
 };
