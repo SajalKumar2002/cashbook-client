@@ -58,21 +58,20 @@ const TableBody = ({ newRow, onToggleRow }) => {
 
         // Other from members
         { name: "otherFromMembers.otherAdmissionFee", type: "number" },
-        { name: "otherFromMembers.otherContribution", type: "number" },
-        { name: "otherFromMembers.otherBuilding", type: "number" },
+        { name: "otherFromMembers.otherBuildingFundContribution", type: "number" },
         { name: "otherFromMembers.otherPenalty", type: "number" },
         { name: "otherFromMembers.otherMiscellaneous", type: "number" },
 
         // Other fields
         { name: "otherFromBank", type: "number" },
-        { name: "otherIncome", type: "number" }
+        { name: "otherIncome", type: "number" },
     ];
 
     const handleInputChange = (e, fieldName) => {
         const { value } = e.target;
-        setFormData(prev => {
+        setFormData((prev) => {
             // Handle nested paths (e.g. "totalAmountReceived.cash")
-            const path = fieldName.split('.');
+            const path = fieldName.split(".");
             const newData = { ...prev };
 
             let current = newData;
@@ -114,7 +113,7 @@ const TableBody = ({ newRow, onToggleRow }) => {
 
     // Helper function to get nested value from an object
     const getNestedValue = (obj, path) => {
-        const keys = path.split('.');
+        const keys = path.split(".");
         return keys.reduce((o, k) => (o || {})[k], obj);
     };
 
@@ -136,33 +135,21 @@ const TableBody = ({ newRow, onToggleRow }) => {
     return (
         <tbody className="text-center align-middle table-light">
             {/* Add new row form */}
+
             {newRow && (
                 <tr className="table-primary">
                     <td className="p-0 position-sticky z-1 start-0 bg-secondary">#</td>
                     {fields.map((field, idx) => (
                         <td key={idx} className="py-1 px-2">
-                            <input
-                                type={field.type}
-                                className="form-control form-control-sm"
-                                value={getNestedValue(formData, field.name) || ""}
-                                onChange={(e) => handleInputChange(e, field.name)}
-                            />
+                            <input type={field.type} className="form-control form-control-sm" value={getNestedValue(formData, field.name) || ""} onChange={(e) => handleInputChange(e, field.name)} />
                         </td>
                     ))}
                     <td className="py-1 px-2">
                         <div className="d-flex gap-1 justify-content-center">
-                            <button
-                                type="button"
-                                className="btn btn-sm btn-success"
-                                onClick={handleSaveRow}
-                            >
+                            <button type="button" className="btn btn-sm btn-success" onClick={handleSaveRow}>
                                 <Save size={14} />
                             </button>
-                            <button
-                                type="button"
-                                className="btn btn-sm btn-outline-secondary"
-                                onClick={onToggleRow}
-                            >
+                            <button type="button" className="btn btn-sm btn-outline-secondary" onClick={onToggleRow}>
                                 <X size={14} />
                             </button>
                         </div>
@@ -177,16 +164,7 @@ const TableBody = ({ newRow, onToggleRow }) => {
 
                     {fields.map((field, idx) => (
                         <td key={idx} className="py-1 px-2">
-                            {editingRow === index ? (
-                                <input
-                                    type={field.type}
-                                    className="form-control form-control-sm"
-                                    value={getNestedValue(formData, field.name) || ""}
-                                    onChange={(e) => handleInputChange(e, field.name)}
-                                />
-                            ) : (
-                                getNestedValue(record, field.name) || ""
-                            )}
+                            {editingRow === index ? <input type={field.type} className="form-control form-control-sm" value={getNestedValue(formData, field.name) || ""} onChange={(e) => handleInputChange(e, field.name)} /> : getNestedValue(record, field.name) || ""}
                         </td>
                     ))}
 
@@ -194,27 +172,15 @@ const TableBody = ({ newRow, onToggleRow }) => {
                         <div className="d-flex gap-1 justify-content-center">
                             {editingRow === index ? (
                                 <>
-                                    <button
-                                        type="button"
-                                        className="btn btn-sm btn-success"
-                                        onClick={() => handleUpdateRow(index)}
-                                    >
+                                    <button type="button" className="btn btn-sm btn-success" onClick={() => handleUpdateRow(index)}>
                                         <Check size={14} />
                                     </button>
-                                    <button
-                                        type="button"
-                                        className="btn btn-sm btn-outline-secondary"
-                                        onClick={handleCancelEdit}
-                                    >
+                                    <button type="button" className="btn btn-sm btn-outline-secondary" onClick={handleCancelEdit}>
                                         <X size={14} />
                                     </button>
                                 </>
                             ) : (
-                                <button
-                                    type="button"
-                                    className="btn btn-sm btn-outline-primary"
-                                    onClick={() => handleEditRow(index, record)}
-                                >
+                                <button type="button" className="btn btn-sm btn-outline-primary" onClick={() => handleEditRow(index, record)}>
                                     <Edit size={14} />
                                 </button>
                             )}
