@@ -1,7 +1,0 @@
-{
-    "printWidth": 300,
-    "proseWrap": "never",
-    "htmlWhitespaceSensitivity": "ignore",
-    "bracketSameLine": true,
-    "singleAttributePerLine": true
-}
