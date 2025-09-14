@@ -6,7 +6,7 @@ const Header = ({ auth, toggleSidebar }) => {
     const [showDropdown, setShowDropdown] = useState(false);
 
     const handleLogout = () => {
-        router.post('/logout');
+        router.post("/logout");
     };
 
     return (
@@ -14,11 +14,7 @@ const Header = ({ auth, toggleSidebar }) => {
             <div className="container-fluid">
                 <div className="header-content">
                     <div className="header-left">
-                        <button
-                            className="hamburger-btn"
-                            onClick={toggleSidebar}
-                            aria-label="Toggle sidebar"
-                        >
+                        <button className="hamburger-btn" onClick={toggleSidebar} aria-label="Toggle sidebar">
                             <Menu size={20} />
                         </button>
                     </div>
@@ -30,19 +26,12 @@ const Header = ({ auth, toggleSidebar }) => {
                     <div className="header-right">
                         {auth && auth.user && (
                             <div className="dropdown">
-                                <button
-                                    className="dropdown-toggle"
-                                    type="button"
-                                    id="userDropdown"
-                                    data-bs-toggle="dropdown"
-                                    aria-expanded="false"
-                                    onClick={() => setShowDropdown(!showDropdown)}
-                                >
+                                <button className="dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false" onClick={() => setShowDropdown(!showDropdown)}>
                                     <User size={18} className="me-2" />
                                     <span>{auth.user.name}</span>
                                     {/* <ChevronDown size={16} className="ms-2" /> */}
                                 </button>
-                                <ul className={`dropdown-menu ${showDropdown ? 'show' : ''}`} aria-labelledby="userDropdown">
+                                <ul className={`dropdown-menu ${showDropdown ? "show" : ""}`} aria-labelledby="userDropdown">
                                     <li>
                                         <button className="dropdown-item" type="button" onClick={handleLogout}>
                                             <LogOut size={16} className="me-2" />
